@@ -2,6 +2,8 @@
 
 A four-page static portfolio built for Task 1 of a web development internship.
 
+**Live site:** https://karthikeyapodicheti.github.io/internshipportfolio/
+
 Plain HTML, one stylesheet, one script. No framework, no build step, no dependencies.
 
 ## Pages
