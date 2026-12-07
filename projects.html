@@ -1,5 +1,10 @@
 <!DOCTYPE html>
 <html lang="en">
+<!--
+  projects.html - Case-study cards for live sites.
+  Each article carries a stable id so other pages can deep-link to it
+  (for example index.html#project-aurelia).
+-->
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -32,6 +37,8 @@
     <div class="container">
       <h1>Projects</h1>
       <p class="lead">Live websites from my GitHub — semantic markup, responsive layouts, SEO-first builds.</p>
+      <!-- Every card follows the same shape: h2 title, paragraph, a list of
+           technology tags, then links to the live demo and source. -->
       <article class="card" id="project-aurelia" aria-labelledby="p1-title">
         <h2 id="p1-title">Aurelia Habitat — Real Estate Website</h2>
         <p>Premium developer portfolio website for Aurelia Habitat, a Hyderabad residential real-estate developer. Next.js 15 + TypeScript with editorial design and a conversion-focused brochure flow.</p>

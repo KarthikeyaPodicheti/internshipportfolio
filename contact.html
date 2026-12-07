@@ -1,5 +1,10 @@
 <!DOCTYPE html>
 <html lang="en">
+<!--
+  contact.html - Contact form plus alternative contact details.
+  The form is progressively enhanced: without JS it falls back to a mailto submit;
+  script.js adds inline validation and an accessible status message.
+-->
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -35,10 +40,13 @@
       <div class="grid-2">
         <section aria-labelledby="form-heading">
           <h2 id="form-heading">Send a message</h2>
+          <!-- Live region: script.js writes success and error text into this. -->
           <p id="form-status" role="status" aria-live="polite"></p>
+          <!-- mailto action is the no-JS fallback; novalidate lets script.js own validation. -->
           <form id="contact-form" action="mailto:karthikeypodicheti25@gmail.com" method="post" enctype="text/plain" novalidate>
             <div class="field">
               <label for="name">Full name</label>
+              <!-- aria-describedby ties each input to its hint and error message. -->
               <input type="text" id="name" name="name" autocomplete="name" required aria-describedby="name-hint name-error" minlength="2" />
               <p class="hint" id="name-hint">Enter your first and last name.</p>
               <p class="error" id="name-error" hidden></p>
@@ -58,6 +66,7 @@
             <button class="btn btn-primary" type="submit">Send message</button>
           </form>
         </section>
+        <!-- Sidebar with direct email and GitHub links. -->
         <aside aria-labelledby="info-heading">
           <h2 id="info-heading">Other ways to reach me</h2>
           <address>

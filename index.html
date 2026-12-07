@@ -1,28 +1,41 @@
 <!DOCTYPE html>
 <html lang="en">
+<!--
+  index.html - Portfolio home page.
+  Static site with no build step. The same header, nav and footer repeat on every
+  page; shared styling lives in style.css and behaviour in script.js.
+-->
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- Title and description are what search engines and shared links show. -->
   <title>P Karthikeya | Front-End Web Developer Portfolio</title>
   <meta name="description" content="Portfolio of P Karthikeya, a front-end web developer specializing in semantic HTML5, accessible CSS, and JavaScript." />
+  <!-- Open Graph tags control the preview card when the link is shared. -->
   <meta property="og:type" content="website" />
   <meta property="og:title" content="P Karthikeya | Front-End Web Developer" />
   <meta property="og:description" content="Semantic, accessible, SEO-friendly web development portfolio." />
   <meta name="theme-color" content="#0f172a" />
+  <!-- Inline SVG favicon so no extra image file has to be hosted. -->
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💼</text></svg>" />
   <link rel="stylesheet" href="style.css" />
+  <!-- JSON-LD structured data describing the person for search engines. -->
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"Person","name":"P Karthikeya","jobTitle":"Front-End Web Developer","knowsAbout":["HTML5","CSS3","JavaScript","Accessibility","SEO"]}
   </script>
 </head>
 <body>
+  <!-- Skip link: lets keyboard users jump past the nav straight to main. -->
   <a class="skip-link" href="#main-content">Skip to main content</a>
+  <!-- Site header: logo plus primary navigation. -->
   <header>
     <div class="container header-inner">
       <a class="logo" href="index.html">P Karthikeya<span aria-hidden="true">.</span></a>
       <nav aria-label="Primary">
+        <!-- The toggle button is only shown on small screens (800px media query). -->
         <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-menu">Menu</button>
         <ul id="primary-menu">
+          <!-- aria-current marks the page the visitor is currently on. -->
           <li><a href="index.html" aria-current="page">Home</a></li>
           <li><a href="about.html">About</a></li>
           <li><a href="projects.html">Projects</a></li>
@@ -32,6 +45,7 @@
     </div>
   </header>
   <main id="main-content">
+    <!-- Hero: the single h1 for this page plus the primary calls to action. -->
     <section class="container hero" aria-labelledby="intro-heading">
       <h1 id="intro-heading">P Karthikeya, Front-End Web Developer</h1>
       <p class="lead">I build fast, semantic, and accessible websites with HTML5, CSS, and JavaScript.</p>
@@ -40,6 +54,7 @@
         <a class="btn btn-secondary" href="https://github.com/KarthikeyaPodicheti" rel="noopener me">GitHub profile</a>
       </p>
     </section>
+    <!-- Three-card summary of what I work with. -->
     <section class="container" aria-labelledby="skills-heading">
       <h2 id="skills-heading">What I do</h2>
       <div class="grid-3">
@@ -57,6 +72,7 @@
         </article>
       </div>
     </section>
+    <!-- Featured work; each link deep-links to the matching card on projects.html. -->
     <section class="container" aria-labelledby="featured-heading">
       <h2 id="featured-heading">Featured projects</h2>
       <div class="grid-2">
@@ -86,6 +102,7 @@
       </nav>
     </div>
   </footer>
+  <!-- defer keeps initial parsing fast and runs the script after the DOM exists. -->
   <script src="script.js" defer></script>
 </body>
 </html>
